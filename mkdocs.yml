@@ -1,0 +1,53 @@
+site_name: Стайлгайд технической документации программного проекта
+site_description: Руководство по стилю технической документации
+site_url: https://yanalauzer.github.io/style-guide-project/
+repo_url: https://github.com/yanalauzer/style-guide-project
+repo_name: style-guide-project
+
+theme:
+  name: material
+  language: ru
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Тёмная тема
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Светлая тема
+  features:
+    - navigation.top
+    - content.code.copy
+
+plugins:
+  - search:
+      lang:
+        - ru
+        - en
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+nav:
+  - Главная: index.md
+  - Стиль изложения: style.md
+  - Орфография и пунктуация: spelling.md
+  - Оформление текста: formatting.md
+  - Правила работы с Markdown: markdown.md
+  - Шаблоны: templates.md
+  - Точечные рекомендации: tips.md
+  - Словари и глоссарии: glossary.md
+  - Тестирование стайлгайда: testing.md
