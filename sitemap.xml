@@ -2,38 +2,42 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://yanalauzer.github.io/style-guide-project/</loc>
-         <lastmod>2026-12-11</lastmod>
+         <lastmod>2026-12-13</lastmod>
+    </url>
+    <url>
+         <loc>https://yanalauzer.github.io/style-guide-project/accessibility/</loc>
+         <lastmod>2026-12-13</lastmod>
     </url>
     <url>
          <loc>https://yanalauzer.github.io/style-guide-project/formatting/</loc>
-         <lastmod>2026-12-11</lastmod>
+         <lastmod>2026-12-13</lastmod>
     </url>
     <url>
          <loc>https://yanalauzer.github.io/style-guide-project/glossary/</loc>
-         <lastmod>2026-12-11</lastmod>
+         <lastmod>2026-12-13</lastmod>
     </url>
     <url>
          <loc>https://yanalauzer.github.io/style-guide-project/markdown/</loc>
-         <lastmod>2026-12-11</lastmod>
+         <lastmod>2026-12-13</lastmod>
     </url>
     <url>
          <loc>https://yanalauzer.github.io/style-guide-project/spelling/</loc>
-         <lastmod>2026-12-11</lastmod>
+         <lastmod>2026-12-13</lastmod>
     </url>
     <url>
          <loc>https://yanalauzer.github.io/style-guide-project/style/</loc>
-         <lastmod>2026-12-11</lastmod>
+         <lastmod>2026-12-13</lastmod>
     </url>
     <url>
          <loc>https://yanalauzer.github.io/style-guide-project/templates/</loc>
-         <lastmod>2026-12-11</lastmod>
+         <lastmod>2026-12-13</lastmod>
     </url>
     <url>
          <loc>https://yanalauzer.github.io/style-guide-project/testing/</loc>
-         <lastmod>2026-12-11</lastmod>
+         <lastmod>2026-12-13</lastmod>
     </url>
     <url>
          <loc>https://yanalauzer.github.io/style-guide-project/tips/</loc>
-         <lastmod>2026-12-11</lastmod>
+         <lastmod>2026-12-13</lastmod>
     </url>
 </urlset>
